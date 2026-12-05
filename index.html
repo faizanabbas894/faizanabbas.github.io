@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan Abbas | AI Engineer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #101a30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #b7c5d8;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #0284c7;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.about, .project, .skill {
+    background: #111d33;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+.about p {
+    color: #cbd5e1;
+    text-align: center;
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.skill, .project {
+    text-align: center;
+    border: 1px solid #263b5a;
+}
+
+.skill h3, .project h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.project p {
+    color: #cbd5e1;
+}
+
+.contact {
+    text-align: center;
+    background: #111d33;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+footer {
+    background: #050914;
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Faizan Abbas.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Faizan Abbas</span></h1>
+
+    <h3>Future AI Engineer | AI Enthusiast</h3>
+
+    <p>
+        I am a BS Artificial Intelligence student
+        passionate about technology, programming,
+        artificial intelligence and innovation.
+        I aim to build intelligent solutions
+        that make the future better.
+    </p>
+
+    <a href="#about" class="btn">Discover More</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+        <p>
+            My name is Faizan Abbas.
+            I am pursuing a Bachelor of Science
+            in Artificial Intelligence at
+            Bahauddin Zakariya University (BZU), Multan.
+
+            I am interested in AI Engineering,
+            Machine Learning, Software Development
+            and AI Entrepreneurship.
+
+            My goal is to become a skilled AI Engineer
+            and create innovative technology solutions.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills & Interests</h2>
+
+    <div class="skills-grid">
+        <div class="skill">
+            <h3>Artificial Intelligence</h3>
+            <p>Learning AI concepts and applications.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Programming</h3>
+            <p>Developing programming skills.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Machine Learning</h3>
+            <p>Exploring intelligent systems.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Web Development</h3>
+            <p>Learning modern website development.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Problem Solving</h3>
+            <p>Building logical and analytical thinking.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Entrepreneurship</h3>
+            <p>Interested in technology startups.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-grid">
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>My personal professional website.</p>
+        </div>
+
+        <div class="project">
+            <h3>AI Projects</h3>
+            <p>My upcoming Artificial Intelligence projects.</p>
+        </div>
+
+        <div class="project">
+            <h3>Programming Projects</h3>
+            <p>My future coding and software projects.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact">
+        <p>Thank you for visiting my portfolio!</p>
+        <p>Let's connect and build something amazing.</p>
+        <p>GitHub: <a href="https://github.com/" target="_blank">Visit GitHub</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Faizan Abbas. All Rights Reserved.</p>
+    <p>Designed with passion for Technology & AI.</p>
+</footer>
+
+</body>
+</html>
